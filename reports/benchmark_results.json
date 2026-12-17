@@ -1,0 +1,42 @@
+[
+  {
+    "experiment": "exp1_yolo11n_baseline",
+    "backbone": "yolo11n.pt",
+    "mAP50": 0.9419,
+    "mAP50_95": 0.8713,
+    "precision": 0.8908,
+    "recall": 0.8894,
+    "size_mb": 5.27,
+    "weights_path": "/content/runs/exp1_yolo11n_baseline/weights/best.pt"
+  },
+  {
+    "experiment": "exp2_yolo11n_tuned",
+    "backbone": "yolo11n.pt",
+    "mAP50": 0.9487,
+    "mAP50_95": 0.8584,
+    "precision": 0.9019,
+    "recall": 0.8804,
+    "size_mb": 5.27,
+    "weights_path": "/content/runs/exp2_yolo11n_tuned/weights/best.pt"
+  },
+  {
+    "experiment": "exp3_yolo11s_tuned",
+    "backbone": "yolo11s.pt",
+    "mAP50": 0.9681,
+    "mAP50_95": 0.8832,
+    "precision": 0.9283,
+    "recall": 0.9257,
+    "size_mb": 18.33,
+    "weights_path": "/content/runs/exp3_yolo11s_tuned/weights/best.pt"
+  },
+  {
+    "experiment": "exp4_yolov8n_tuned",
+    "backbone": "yolov8n.pt",
+    "mAP50": 0.9745,
+    "mAP50_95": 0.88,
+    "precision": 0.915,
+    "recall": 0.9124,
+    "size_mb": 6.23,
+    "weights_path": "/content/runs/exp4_yolov8n_tuned/weights/best.pt"
+  }
+]

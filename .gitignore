@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# Data & Large Artifacts
+data/raw/
+data/processed/
+*.zip
+*.pt
+*.engine
+runs/
+weights/*
+!weights/best.onnx
+deploy/hf_space/
+
+# Environment & IDE
+.env
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
