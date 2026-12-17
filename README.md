@@ -1,5 +1,10 @@
 # Vietnamese Traffic Sign Detection & Tracking (QCVN 41:2019)
 
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Streamlit%20Cloud-FF4B4B?logo=streamlit&logoColor=white)](https://vn-traffic-sign-detection.streamlit.app)
+[![Tests](https://img.shields.io/badge/QA%20Tests-29%2F29%20Passed-2ea44f)](reports/test_execution_report.md)
+
+**Live Demo:** https://vn-traffic-sign-detection.streamlit.app
+
 End-to-end computer vision pipeline for real-time Vietnamese traffic sign detection, multi-frame tracking, and CPU-optimized ONNX deployment covering **51 traffic sign classes** under **QCVN 41:2019/BGTVT** (Prohibition, Warning, and Mandatory signs).
 
 ## System Architecture
